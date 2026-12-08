@@ -1,3 +1,13 @@
+opencode.json
+docs/
+AGENTS.md
+
+# Part C
+data/
+/figures/part_c/
+part_c.pdf
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
